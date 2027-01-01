@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-DK3Fl9T5.js";import"./chunk-QZK3M7IM-AlqjdJqr.js";import{t}from"./chunk-LBER75W4-CjTfxCk1.js";var n=e({KPattern:()=>t});export{n as t};
