@@ -1,4 +1,4 @@
-import"./chunk-QZK3M7IM-pYI9iKb7.js";import{d as e,f as t,g as n}from"./solver.worker-BbcQLvPM.js";import{t as r}from"./chunk-7LEVC3YR-ClGaM87F.js";var i=null;async function a(){return i??=o()}async function o(){return r(await e.kpuzzle(),`SubgroupSizes 24 21 18 15 12 9 6
+import"./chunk-QZK3M7IM-pYI9iKb7.js";import{d as e,f as t,g as n}from"./solver.worker-DH9JV9MW.js";import{t as r}from"./chunk-7LEVC3YR-ClGaM87F.js";var i=null;async function a(){return i??=o()}async function o(){return r(await e.kpuzzle(),`SubgroupSizes 24 21 18 15 12 9 6
 
 Alg F
 Alg F2

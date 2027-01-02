@@ -1,1 +1,0 @@
-import{t as e}from"./solver.worker-BbcQLvPM.js";e.expose&&import(`./inside-UWSZBO4Y-8jsfVvMb.js`).then(()=>{globalThis.postMessage?globalThis.postMessage(`comlink-exposed`):globalThis.process.getBuiltinModule(`node:worker_threads`).parentPort?.postMessage(`comlink-exposed`)});var t=import.meta.url;export{t as WORKER_ENTRY_FILE_URL};
