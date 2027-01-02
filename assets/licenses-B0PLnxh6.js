@@ -21,6 +21,10 @@ min2phase (in cubing.js)
 https://github.com/cs0x7f/min2phase
 Copyright (c) 2023 Chen Shuang
 
+@moishy/algsets (algorithm lists)
+https://github.com/moishy-r/moishy-cubing
+Copyright (c) 2026 Moshe Rosenberg
+
 three.js
 https://github.com/mrdoob/three.js
 Copyright © 2010-2024 three.js authors
